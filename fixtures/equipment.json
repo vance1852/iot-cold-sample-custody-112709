@@ -1,0 +1,40 @@
+{
+  "peers": [
+    "lab",
+    "cabinet",
+    "reader",
+    "arm",
+    "analyzer",
+    "bench"
+  ],
+  "cabinet_slots": [
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "tray_slots": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "analyzer_slots": [
+    "Z1",
+    "Z2"
+  ],
+  "assays": [
+    {
+      "id": "screen",
+      "consumes": false,
+      "duration_s": 45
+    },
+    {
+      "id": "confirm",
+      "consumes": true,
+      "duration_s": 85
+    }
+  ],
+  "positive_cold_states": [
+    "sealed_cold"
+  ],
+  "clock_unit": "s"
+}
